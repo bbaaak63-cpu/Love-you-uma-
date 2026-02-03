@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Uma ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 50px;
+            color: #5a1a1a;
+        }
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            margin: auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #e6005c;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .heart {
+            font-size: 40px;
+            animation: beat 1s infinite;
+        }
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        .signature {
+            margin-top: 30px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Happy Valentine’s Day, Uma 💖</h1>
+        
+        <p>
+            Uma, I love you.  
+            I will always love you.  
+            You will be only yours.
+        </p>
+
+        <p>
+            You are my favorite person,  
+            my safe place,  
+            my heart.
+        </p>
+
+        <p>
+            No matter what happens,  
+            my love for you will never change.
+        </p>
+
+        <div class="heart">❤️</div>
+
+        <p class="signature">
+            Forever yours,<br>
+            Bibek
+        </p>
+    </div>
+
+</body>
+</html>
